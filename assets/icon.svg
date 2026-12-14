@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 1080">
+  <defs>
+    <style>
+      .cls-1{fill:#222628}
+      .cls-2{fill:#ffffff}
+    </style>
+  </defs>
+  <title>Icon</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="0" y="0" width="1080" height="1080" class="cls-1"/>
+    <path d="M689.396 217.49 L892.859 217.49 L579.442 745.626 C561.545 775.063 544.077 797.723 527.061 813.591 C510.03 829.474 494.296 841.014 479.873 848.224 C465.441 855.45 453.035 859.627 442.647 860.78 C432.255 861.94 425.033 862.51 421.002 862.51 L233.989 862.51 L233.989 406.233 L408.879 406.233 L409.744 719.654 Z" class="cls-2"/>
+  </g>
+</svg>
