@@ -152,7 +152,7 @@ Start with a **7-day trial with everything open**: an e-mail and a code, no pass
 <details>
 <summary><b>Google User Data</b></summary>
 
-When you connect a Google account, Every uses Gmail, Google Drive and YouTube data only on your computer, to show it to you and
+When you connect a Google account, Every uses Google Drive only on your computer, to show it to you and
 to do the tasks you ask for. It is not sent to our servers, sold or used for advertising. Every's use of information received
 from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
 including the Limited Use requirements. Details: [Google User Data](https://itsevery.com/google-data) ·
