@@ -100,8 +100,6 @@ of work, or the one you pick.
   delete means Trash.
 - **Telegram:** run your company from your phone: give tasks, get reports and files, approve or revise.
 - **Google Drive:** bring files in, send results back. Never shares or deletes your files.
-- **YouTube:** connect channels, see statistics and comparisons, ask the channel lead. Read-only. Each channel gets its own
-  office floor and a four-person team.
 
 </details>
 
@@ -129,7 +127,7 @@ Start with a **7-day trial with everything open**: an e-mail and a code, no pass
 | **Computers** | 1 | 1 | 2 | 2 |
 | **Agents and Parallel Tasks** | 5 agents, 1 task at a time | More | More | More |
 | **Virtual Office, Terminal, E-mail, Telegram** | ✓ | ✓ | ✓ | ✓ |
-| **YouTube, Google Drive** | | ✓ | ✓ | ✓ |
+| **Google Drive** | | ✓ | ✓ | ✓ |
 | **Company Brain, Skills, Media Library, Routines** | | ✓ | ✓ | ✓ |
 | **MCP Servers, Computer Use** | | ✓ | ✓ | ✓ |
 | **Your Own Name and Logo** | | ✓ | ✓ | ✓ |
@@ -152,7 +150,7 @@ Start with a **7-day trial with everything open**: an e-mail and a code, no pass
 <details>
 <summary><b>Google User Data</b></summary>
 
-When you connect a Google account, Every uses Google Drive only on your computer, to show it to you and
+When you connect a Google account, Every uses Gmail and Google Drive data only on your computer, to show it to you and
 to do the tasks you ask for. It is not sent to our servers, sold or used for advertising. Every's use of information received
 from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
 including the Limited Use requirements. Details: [Google User Data](https://itsevery.com/google-data) ·
