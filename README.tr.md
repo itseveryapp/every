@@ -43,7 +43,7 @@ Gemini hesaplarıyla çalışır, öğrendiklerini hatırlar ve yaptıkları her
 - **Komuta Merkezi, Görevler, Organizasyon, Eylem Defteri** (her dış eylem kayıtlı, mümkünse geri alınır).
 - **Şirket Beyni:** gerçek işinizden oluşan, soru sorabileceğiniz bilgi ağı. **Beceriler**, **Medya Kütüphanesi**.
 - **Sanal Ofis** (2B ve 3B), **Rutinler**, **Bilgisayar Kullanımı** (uygulama başına onay, acil durdurma), **MCP Sunucuları**, **Terminal**.
-- **E-posta** (yalnızca taslak yazar, asla kendi göndermez), **Telegram**, **Google Drive**, **YouTube** (salt okunur).
+- **E-posta** (yalnızca taslak yazar, asla kendi göndermez), **Telegram**, **Google Drive**.
 - **Kendi markanız**, temalar, İngilizce ve Türkçe, yedekleme ve geri yükleme.
 
 Her özellik ayrı bir modüldür: gerekmeyeni kapatın; biri bozulsa diğerleri çalışmaya devam eder.
