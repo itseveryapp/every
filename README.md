@@ -96,7 +96,7 @@ of work, or the one you pick.
 <details>
 <summary><b>Connections</b></summary>
 
-- **E-mail (Gmail, Outlook):** reads, sorts, summarises and applies your rules. Writes drafts only, never sends by itself;
+- **E-mail (Gmail):** reads, sorts, summarises and applies your rules. Writes drafts only, never sends by itself;
   delete means Trash.
 - **Telegram:** get task notifications on Free. With a paid plan, give tasks, approve or request revisions, and send or receive files from your phone.
 - **Google Drive:** bring files in, send results back. Never shares or deletes your files.
