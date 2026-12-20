@@ -42,7 +42,7 @@ accounts you already have, remember what they learned, and record every action t
 | 2 | **Connect Your AI** | Claude, ChatGPT or Gemini. One account is enough. |
 | 3 | **Give a Goal** | In plain language, for example *"Launch the product page"*. |
 | 4 | **The Team Works** | The General Manager plans; each agent takes its part. |
-| 5 | **Approve the Result** | Files and text arrive; approve or ask for changes, on your PC or from Telegram. |
+| 5 | **Approve the Result** | Files and text arrive; approve or ask for changes, on your PC, or from Telegram with a paid plan. |
 | 6 | **The Company Learns** | Lessons, preferences and past work are remembered for next time. |
 
 ## Meet the Team
@@ -98,7 +98,7 @@ of work, or the one you pick.
 
 - **E-mail (Gmail, Outlook):** reads, sorts, summarises and applies your rules. Writes drafts only, never sends by itself;
   delete means Trash.
-- **Telegram:** run your company from your phone: give tasks, get reports and files, approve or revise.
+- **Telegram:** get task notifications on Free. With a paid plan, give tasks, approve or request revisions, and send or receive files from your phone.
 - **Google Drive:** bring files in, send results back. Never shares or deletes your files.
 
 </details>
@@ -126,9 +126,12 @@ Start with a **7-day trial with everything open**: an e-mail and a code, no pass
 | **Price** | $0 after the trial | $12 / month | $59 / 6 months | **$99 / year** |
 | **Computers** | 1 | 1 | 2 | 2 |
 | **Agents and Parallel Tasks** | 5 agents, 1 task at a time | More | More | More |
-| **Virtual Office, Terminal, E-mail, Telegram** | ✓ | ✓ | ✓ | ✓ |
+| **Virtual Office, Terminal, E-mail** | ✓ | ✓ | ✓ | ✓ |
+| **Telegram** | Notifications only | Notifications and remote control | Notifications and remote control | Notifications and remote control |
 | **Google Drive** | | ✓ | ✓ | ✓ |
-| **Company Brain, Skills, Media Library, Routines** | | ✓ | ✓ | ✓ |
+| **Company Brain, Media Library** | ✓ | ✓ | ✓ | ✓ |
+| **Skills** | 5 active skills you create or install; skills your team learns on its own do not count | ✓ | ✓ | ✓ |
+| **Routines** | 1 active routine | ✓ | ✓ | ✓ |
 | **MCP Servers, Computer Use** | | ✓ | ✓ | ✓ |
 | **Your Own Name and Logo** | | ✓ | ✓ | ✓ |
 
@@ -136,7 +139,7 @@ Start with a **7-day trial with everything open**: an e-mail and a code, no pass
 - Prices in US dollars; taxes shown at checkout. Orders are processed by Paddle.com, our Merchant of Record.
   **14-day refunds** on every payment.
 - Bring your own AI accounts: their fees are not included.
-- When a plan ends, Every keeps working as Free. Nothing you made is deleted.
+- When a trial or plan ends, Every keeps working as Free. Nothing you made is deleted: items over the Free limits are paused, and you choose what stays active.
 
 ## Privacy and Your Data
 
