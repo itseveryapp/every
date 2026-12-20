@@ -38,8 +38,8 @@ accounts you already have, remember what they learned, and record every action t
 
 | | Step | What Happens |
 |:-:|---|---|
-| 1 | **Install** | Download Every for Windows. No sign-up needed to download. |
-| 2 | **Connect Your AI** | Claude, ChatGPT or Gemini. One account is enough. |
+| 1 | **Install** | Download Every for Windows. No sign-up needed to download. Setup shows which helper programs are missing and installs them when you say so. |
+| 2 | **Connect Your AI** | Claude, ChatGPT or Gemini, with your account or your own API key. One is enough. |
 | 3 | **Give a Goal** | In plain language, for example *"Launch the product page"*. |
 | 4 | **The Team Works** | The General Manager plans; each agent takes its part. |
 | 5 | **Approve the Result** | Files and text arrive; approve or ask for changes, on your PC, or from Telegram with a paid plan. |
@@ -110,6 +110,7 @@ of work, or the one you pick.
 - **Your Own Brand:** your name, logo, colour and tagline inside your copy (paid plans).
 - **Two Languages:** English and Turkish, including how the app understands and remembers both.
 - **Safety Net:** backups, restore, and a reset that keeps your old data.
+- **No Surprise Installs:** Every does not install helper programs or download its own updates by itself; it tells you and waits for your click.
 
 </details>
 
@@ -138,7 +139,7 @@ Start with a **7-day trial with everything open**: an e-mail and a code, no pass
 - **Bulk discounts** from 10 licenses. See [itsevery.com](https://itsevery.com/#pricing).
 - Prices in US dollars; taxes shown at checkout. Orders are processed by Paddle.com, our Merchant of Record.
   **14-day refunds** on every payment.
-- Bring your own AI accounts: their fees are not included.
+- Bring your own AI accounts or API keys: their fees are not included.
 - When a trial or plan ends, Every keeps working as Free. Nothing you made is deleted: items over the Free limits are paused, and you choose what stays active.
 
 ## Privacy and Your Data
@@ -147,8 +148,8 @@ Start with a **7-day trial with everything open**: an e-mail and a code, no pass
 - **Encrypted secrets:** passwords, keys and tokens are kept in the Windows encrypted vault.
 - **Honest detail:** when an agent works, the text it needs goes to the AI provider you connected, under your account and
   their terms.
-- **Our server** is contacted only for licensing and updates. Usage statistics and error reports are optional and off until you
-  turn them on.
+- **Our server** is contacted for licensing and, if you connect a Google account, to complete the sign-in. Updates come from
+  GitHub. Usage statistics and error reports are optional and off until you turn them on.
 
 <details>
 <summary><b>Google User Data</b></summary>
@@ -166,7 +167,8 @@ including the Limited Use requirements. Details: [Google User Data](https://itse
 | | |
 |---|---|
 | **System** | Windows 10 or 11, 64-bit |
-| **AI** | At least one account: Claude, ChatGPT or Gemini |
+| **AI** | At least one account or API key: Claude, ChatGPT or Gemini |
+| **Helper Programs** | Such as Claude Code, Codex, Node.js and FFmpeg; setup checks them and installs what is missing with your approval |
 | **Internet** | For your AI provider, license checks and updates |
 
 ## Coming Later

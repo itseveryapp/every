@@ -31,8 +31,8 @@ Gemini hesaplarıyla çalışır, öğrendiklerini hatırlar ve yaptıkları her
 
 | | Adım | Ne Olur |
 |:-:|---|---|
-| 1 | **Kurun** | Every'yi Windows için indirin; indirmek için üyelik gerekmez. |
-| 2 | **Yapay Zekânızı Bağlayın** | Claude, ChatGPT veya Gemini. Bir hesap yeter. |
+| 1 | **Kurun** | Every'yi Windows için indirin; indirmek için üyelik gerekmez. Kurulum, eksik yardımcı programları gösterir ve siz isteyince kurar. |
+| 2 | **Yapay Zekânızı Bağlayın** | Claude, ChatGPT veya Gemini; hesabınızla ya da kendi API anahtarınızla. Biri yeter. |
 | 3 | **Bir Hedef Verin** | Düz bir cümleyle, örneğin *"Ürün sayfasını yayına al"*. |
 | 4 | **Ekip Çalışır** | Genel Müdür planlar, her ajan kendi payını alır. |
 | 5 | **Sonucu Onaylayın** | Dosyalar ve metinler gelir; bilgisayardan, ücretli plandaysanız Telegram’dan da onaylayın veya düzeltme isteyin. |
@@ -41,10 +41,11 @@ Gemini hesaplarıyla çalışır, öğrendiklerini hatırlar ve yaptıkları her
 ## Öne Çıkanlar
 
 - **Komuta Merkezi, Görevler, Organizasyon, Eylem Defteri** (her dış eylem kayıtlı, mümkünse geri alınır).
-- **Şirket Beyni:** gerçek işinizden oluşan, soru sorabileceğiniz bilgi ağı. **Beceriler**, **Medya Kütüphanesi**.
+- **Şirket Beyni:** gerçek işinizden oluşan, soru sorabileceğiniz bilgi ağı. **Yetenekler**, **Medya Kütüphanesi**.
 - **Sanal Ofis** (2B ve 3B), **Rutinler**, **Bilgisayar Kullanımı** (uygulama başına onay, acil durdurma), **MCP Sunucuları**, **Terminal**.
-- **E-posta** (yalnızca taslak yazar, asla kendi göndermez), **Telegram** (Ücretsiz planda iş bildirimleri; ücretli planda uzaktan görev verme, onaylama, düzeltme isteme ve dosya alışverişi), **Google Drive**.
+- **E-posta (Gmail)** (yalnızca taslak yazar, asla kendi göndermez), **Telegram** (Ücretsiz planda iş bildirimleri; ücretli planda uzaktan görev verme, onaylama, düzeltme isteme ve dosya alışverişi), **Google Drive**.
 - **Kendi markanız**, temalar, İngilizce ve Türkçe, yedekleme ve geri yükleme.
+- **Sizden habersiz kurulum yok:** Every yardımcı programları kendiliğinden kurmaz, kendi güncellemesini kendiliğinden indirmez; haber verir ve tıklamanızı bekler.
 
 Her özellik ayrı bir modüldür: gerekmeyeni kapatın; biri bozulsa diğerleri çalışmaya devam eder.
 
@@ -52,23 +53,24 @@ Her özellik ayrı bir modüldür: gerekmeyeni kapatın; biri bozulsa diğerleri
 
 **7 günlük deneme, her şey açık** (yalnızca e-posta ve kod, şifre yok).
 
-**Ücretsiz ($0):** 1 bilgisayar, 5 ajan ve aynı anda 1 görev. Sanal Ofis, Terminal, E-posta, Şirket Beyni, Medya Kütüphanesi ve Telegram bildirimleri dahil. 1 etkin rutin ve kendi oluşturduğunuz ya da dışarıdan kurduğunuz 5 etkin beceri kullanabilirsiniz. Ekibin kendi öğrendiği beceriler bu sınıra dahil değildir.
+**Ücretsiz ($0):** 1 bilgisayar, 5 ajan ve aynı anda 1 görev. Sanal Ofis, Terminal, E-posta, Şirket Beyni, Medya Kütüphanesi ve Telegram bildirimleri dahil. 1 etkin rutin ve kendi oluşturduğunuz ya da dışarıdan kurduğunuz 5 etkin yetenek kullanabilirsiniz. Ekibin kendi öğrendiği yetenekler bu sınıra dahil değildir.
 
 **Ücretli planlar:** Telegram’dan görev verebilir, onaylayabilir, düzeltme isteyebilir ve dosya gönderip alabilirsiniz. Fiyatlar: **aylık $12**, **6 aylık $59**, **yıllık $99** (6 aylık ve yıllıkta 2 bilgisayar, tüm özellikler, kendi
 adınız ve logonuz). 10 lisanstan itibaren toplu indirim. Siparişleri Satıcı Kaydı (Merchant of Record) olarak Paddle.com işler;
-her ödemede **14 gün iade**. Yapay zekâ hesaplarınızın ücreti dahil değildir. Deneme veya plan bittiğinde Every Ücretsiz olarak çalışmaya devam eder. Yaptığınız hiçbir şey silinmez; sınırı aşanlar bekler ve hangilerinin etkin kalacağını siz seçersiniz.
+her ödemede **14 gün iade**. Yapay zekâ hesaplarınızın ya da API anahtarlarınızın ücreti dahil değildir. Deneme veya plan bittiğinde Every Ücretsiz olarak çalışmaya devam eder. Yaptığınız hiçbir şey silinmez; sınırı aşanlar bekler ve hangilerinin etkin kalacağını siz seçersiniz.
 
 ## Gizlilik
 
 Dosyalarınız, hafızanız ve ayarlarınız kendi bilgisayarınızdadır; şifreler ve anahtarlar Windows'un şifreli kasasında tutulur.
-Bir ajan çalışırken gereken metin, bağladığınız yapay zekâ sağlayıcısına sizin hesabınızla gider. Sunucumuza yalnızca lisans ve
-güncelleme için bağlanılır; kullanım istatistikleri ve hata raporları isteğe bağlıdır ve siz açana kadar kapalıdır. Google
+Bir ajan çalışırken gereken metin, bağladığınız yapay zekâ sağlayıcısına sizin hesabınızla gider. Sunucumuza lisans için ve
+Google hesabı bağlarsanız girişi tamamlamak için bağlanılır; güncellemeler GitHub'dan gelir. Kullanım istatistikleri ve hata raporları isteğe bağlıdır ve siz açana kadar kapalıdır. Google
 verileri yalnızca bilgisayarınızda kullanılır: [Google Kullanıcı Verileri](https://itsevery.com/google-data) ·
 [Gizlilik Politikası](https://itsevery.com/privacy).
 
 ## Gereksinimler
 
-Windows 10 veya 11 (64 bit), en az bir yapay zekâ hesabı (Claude, ChatGPT veya Gemini), internet bağlantısı.
+Windows 10 veya 11 (64 bit), en az bir yapay zekâ hesabı veya API anahtarı (Claude, ChatGPT veya Gemini), internet bağlantısı.
+Claude Code, Codex, Node.js ve FFmpeg gibi yardımcı programlara kurulum bakar, eksik olanları onayınızla kurar.
 
 ## Destek
 
