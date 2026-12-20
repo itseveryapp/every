@@ -96,7 +96,7 @@ of work, or the one you pick.
 <details>
 <summary><b>Connections</b></summary>
 
-- **E-mail (Gmail):** reads, sorts, summarises and applies your rules. Writes drafts only, never sends by itself;
+- **Gmail:** reads, sorts, summarises and applies your rules. Writes drafts only, never sends by itself;
   delete means Trash.
 - **Telegram:** get task notifications on Free. With a paid plan, give tasks, approve or request revisions, and send or receive files from your phone.
 - **Google Drive:** bring files in, send results back. Never shares or deletes your files.
@@ -127,7 +127,7 @@ Start with a **7-day trial with everything open**: an e-mail and a code, no pass
 | **Price** | $0 after the trial | $12 / month | $59 / 6 months | **$99 / year** |
 | **Computers** | 1 | 1 | 2 | 2 |
 | **Agents and Parallel Tasks** | 5 agents, 1 task at a time | More | More | More |
-| **Virtual Office, Terminal, E-mail** | ✓ | ✓ | ✓ | ✓ |
+| **Virtual Office, Terminal, Gmail** | ✓ | ✓ | ✓ | ✓ |
 | **Telegram** | Notifications only | Notifications and remote control | Notifications and remote control | Notifications and remote control |
 | **Google Drive** | | ✓ | ✓ | ✓ |
 | **Company Brain, Media Library** | ✓ | ✓ | ✓ | ✓ |

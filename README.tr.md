@@ -43,7 +43,7 @@ Gemini hesaplarıyla çalışır, öğrendiklerini hatırlar ve yaptıkları her
 - **Komuta Merkezi, Görevler, Organizasyon, Eylem Defteri** (her dış eylem kayıtlı, mümkünse geri alınır).
 - **Şirket Beyni:** gerçek işinizden oluşan, soru sorabileceğiniz bilgi ağı. **Yetenekler**, **Medya Kütüphanesi**.
 - **Sanal Ofis** (2B ve 3B), **Rutinler**, **Bilgisayar Kullanımı** (uygulama başına onay, acil durdurma), **MCP Sunucuları**, **Terminal**.
-- **E-posta (Gmail)** (yalnızca taslak yazar, asla kendi göndermez), **Telegram** (Ücretsiz planda iş bildirimleri; ücretli planda uzaktan görev verme, onaylama, düzeltme isteme ve dosya alışverişi), **Google Drive**.
+- **Gmail** (yalnızca taslak yazar, asla kendi göndermez), **Telegram** (Ücretsiz planda iş bildirimleri; ücretli planda uzaktan görev verme, onaylama, düzeltme isteme ve dosya alışverişi), **Google Drive**.
 - **Kendi markanız**, temalar, İngilizce ve Türkçe, yedekleme ve geri yükleme.
 - **Sizden habersiz kurulum yok:** Every yardımcı programları kendiliğinden kurmaz, kendi güncellemesini kendiliğinden indirmez; haber verir ve tıklamanızı bekler.
 
@@ -53,7 +53,7 @@ Her özellik ayrı bir modüldür: gerekmeyeni kapatın; biri bozulsa diğerleri
 
 **7 günlük deneme, her şey açık** (yalnızca e-posta ve kod, şifre yok).
 
-**Ücretsiz ($0):** 1 bilgisayar, 5 ajan ve aynı anda 1 görev. Sanal Ofis, Terminal, E-posta, Şirket Beyni, Medya Kütüphanesi ve Telegram bildirimleri dahil. 1 etkin rutin ve kendi oluşturduğunuz ya da dışarıdan kurduğunuz 5 etkin yetenek kullanabilirsiniz. Ekibin kendi öğrendiği yetenekler bu sınıra dahil değildir.
+**Ücretsiz ($0):** 1 bilgisayar, 5 ajan ve aynı anda 1 görev. Sanal Ofis, Terminal, Gmail, Şirket Beyni, Medya Kütüphanesi ve Telegram bildirimleri dahil. 1 etkin rutin ve kendi oluşturduğunuz ya da dışarıdan kurduğunuz 5 etkin yetenek kullanabilirsiniz. Ekibin kendi öğrendiği yetenekler bu sınıra dahil değildir.
 
 **Ücretli planlar:** Telegram’dan görev verebilir, onaylayabilir, düzeltme isteyebilir ve dosya gönderip alabilirsiniz. Fiyatlar: **aylık $12**, **6 aylık $59**, **yıllık $99** (6 aylık ve yıllıkta 2 bilgisayar, tüm özellikler, kendi
 adınız ve logonuz). 10 lisanstan itibaren toplu indirim. Siparişleri Satıcı Kaydı (Merchant of Record) olarak Paddle.com işler;
