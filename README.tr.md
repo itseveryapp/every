@@ -35,7 +35,7 @@ Gemini hesaplarıyla çalışır, öğrendiklerini hatırlar ve yaptıkları her
 | 2 | **Yapay Zekânızı Bağlayın** | Claude, ChatGPT veya Gemini. Bir hesap yeter. |
 | 3 | **Bir Hedef Verin** | Düz bir cümleyle, örneğin *"Ürün sayfasını yayına al"*. |
 | 4 | **Ekip Çalışır** | Genel Müdür planlar, her ajan kendi payını alır. |
-| 5 | **Sonucu Onaylayın** | Dosyalar ve metinler gelir; bilgisayardan ya da Telegram'dan onaylayın veya düzeltme isteyin. |
+| 5 | **Sonucu Onaylayın** | Dosyalar ve metinler gelir; bilgisayardan, ücretli plandaysanız Telegram’dan da onaylayın veya düzeltme isteyin. |
 | 6 | **Şirket Öğrenir** | Dersler, tercihler ve geçmiş işler bir sonraki sefer için hatırlanır. |
 
 ## Öne Çıkanlar
@@ -43,18 +43,20 @@ Gemini hesaplarıyla çalışır, öğrendiklerini hatırlar ve yaptıkları her
 - **Komuta Merkezi, Görevler, Organizasyon, Eylem Defteri** (her dış eylem kayıtlı, mümkünse geri alınır).
 - **Şirket Beyni:** gerçek işinizden oluşan, soru sorabileceğiniz bilgi ağı. **Beceriler**, **Medya Kütüphanesi**.
 - **Sanal Ofis** (2B ve 3B), **Rutinler**, **Bilgisayar Kullanımı** (uygulama başına onay, acil durdurma), **MCP Sunucuları**, **Terminal**.
-- **E-posta** (yalnızca taslak yazar, asla kendi göndermez), **Telegram**, **Google Drive**.
+- **E-posta** (yalnızca taslak yazar, asla kendi göndermez), **Telegram** (Ücretsiz planda iş bildirimleri; ücretli planda uzaktan görev verme, onaylama, düzeltme isteme ve dosya alışverişi), **Google Drive**.
 - **Kendi markanız**, temalar, İngilizce ve Türkçe, yedekleme ve geri yükleme.
 
 Her özellik ayrı bir modüldür: gerekmeyeni kapatın; biri bozulsa diğerleri çalışmaya devam eder.
 
 ## Planlar
 
-**7 günlük deneme, her şey açık** (yalnızca e-posta ve kod, şifre yok). Sonra Ücretsiz ($0, 1 bilgisayar, 5 ajan, Sanal Ofis,
-Terminal, E-posta ve Telegram) ya da Every: **aylık $12**, **6 aylık $59**, **yıllık $99** (6 aylık ve yıllıkta 2 bilgisayar, tüm özellikler, kendi
+**7 günlük deneme, her şey açık** (yalnızca e-posta ve kod, şifre yok).
+
+**Ücretsiz ($0):** 1 bilgisayar, 5 ajan ve aynı anda 1 görev. Sanal Ofis, Terminal, E-posta, Şirket Beyni, Medya Kütüphanesi ve Telegram bildirimleri dahil. 1 etkin rutin ve kendi oluşturduğunuz ya da dışarıdan kurduğunuz 5 etkin beceri kullanabilirsiniz. Ekibin kendi öğrendiği beceriler bu sınıra dahil değildir.
+
+**Ücretli planlar:** Telegram’dan görev verebilir, onaylayabilir, düzeltme isteyebilir ve dosya gönderip alabilirsiniz. Fiyatlar: **aylık $12**, **6 aylık $59**, **yıllık $99** (6 aylık ve yıllıkta 2 bilgisayar, tüm özellikler, kendi
 adınız ve logonuz). 10 lisanstan itibaren toplu indirim. Siparişleri Satıcı Kaydı (Merchant of Record) olarak Paddle.com işler;
-her ödemede **14 gün iade**. Yapay zekâ hesaplarınızın ücreti dahil değildir. Plan bittiğinde Every Ücretsiz olarak çalışmaya devam
-eder; yaptığınız hiçbir şey silinmez.
+her ödemede **14 gün iade**. Yapay zekâ hesaplarınızın ücreti dahil değildir. Deneme veya plan bittiğinde Every Ücretsiz olarak çalışmaya devam eder. Yaptığınız hiçbir şey silinmez; sınırı aşanlar bekler ve hangilerinin etkin kalacağını siz seçersiniz.
 
 ## Gizlilik
 
